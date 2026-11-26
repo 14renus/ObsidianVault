@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Fréchet inception distance (FID).md",
+                "file": "Notes/signal to noise ratio.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fréchet inception distance (FID)"
+              "title": "signal to noise ratio"
             }
           }
         ],
@@ -148,7 +148,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Fréchet inception distance (FID).md",
+                "file": "Notes/signal to noise ratio.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -231,8 +231,9 @@
   },
   "active": "cf75e224b2f63d75",
   "lastOpenFiles": [
-    "Notes/CRPS.md",
     "Notes/Fréchet inception distance (FID).md",
+    "Notes/signal to noise ratio.md",
+    "Notes/CRPS.md",
     "MOC/Distribution scores.md",
     "Notes/Untitled 7.base",
     "Conferences and Events/Sci Fai 2026.md",
