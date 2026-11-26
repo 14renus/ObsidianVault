@@ -13,72 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Conferences and Events/Sci Fai 2026.md",
+                "file": "MOC/Distribution scores.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sci Fai 2026"
+              "title": "Distribution scores"
             }
           },
           {
-            "id": "f1ede3aca94190c7",
+            "id": "bd619901b65f630a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/autoregressive vs non auto.md",
+                "file": "Notes/CRPS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "autoregressive vs non auto"
+              "title": "CRPS"
             }
           },
           {
-            "id": "827c592c58b749b6",
+            "id": "cf75e224b2f63d75",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Autoencoder.md",
+                "file": "Notes/Fréchet inception distance (FID).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Autoencoder"
-            }
-          },
-          {
-            "id": "4de7566f6cf5682f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/data assimilation.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "data assimilation"
-            }
-          },
-          {
-            "id": "170d366fffacb72b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/Fourier transform.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Fourier transform"
+              "title": "Fréchet inception distance (FID)"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -90,7 +62,7 @@
       {
         "id": "52767f1a6236734b",
         "type": "tabs",
-        "dimension": 71.99471598414794,
+        "dimension": 52.770448548812666,
         "children": [
           {
             "id": "aa93b98ea430133b",
@@ -99,7 +71,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -111,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "data assimilation",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -137,7 +111,7 @@
       {
         "id": "fcf4645e24341c3a",
         "type": "tabs",
-        "dimension": 28.005284015852048,
+        "dimension": 47.229551451187334,
         "children": [
           {
             "id": "efc1e099d89fd690",
@@ -174,13 +148,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/data assimilation.md",
+                "file": "Notes/Fréchet inception distance (FID).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of data assimilation"
+              "title": "Outline"
             }
           },
           {
@@ -222,8 +196,8 @@
             "state": {
               "type": "ReferenceListView",
               "state": {},
-              "icon": "quote-glyph",
-              "title": "References"
+              "icon": "lucide-ghost",
+              "title": "ReferenceListView"
             }
           },
           {
@@ -232,8 +206,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           }
         ]
@@ -251,18 +225,24 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4de7566f6cf5682f",
+  "active": "cf75e224b2f63d75",
   "lastOpenFiles": [
-    "Talks/Untitled.base",
+    "Notes/CRPS.md",
+    "Notes/Fréchet inception distance (FID).md",
+    "MOC/Distribution scores.md",
+    "Notes/Untitled 7.base",
+    "Conferences and Events/Sci Fai 2026.md",
+    "Notes/Autoencoder.md",
+    "Notes/Fourier transform.md",
     "Notes/data assimilation.md",
+    "Talks/Untitled.base",
     "Talks/Inverting scientific images with score-based generative models.md",
     "Notes/VAE.md",
-    "Notes/Autoencoder.md",
     "Untitled 2.base",
-    "Notes/Fourier transform.md",
     "Notes/autoregressive vs non auto.md",
     "Untitled.base",
     "Untitled.canvas",
@@ -272,7 +252,6 @@
     "Notes/Power Spectra - 2D.md",
     "Notes/DDPM (Denoising Diffusion Probabilistic Model) (Ho et al 2020).md",
     "People/Tom Anderson.md",
-    "Conferences and Events/Sci Fai 2026.md",
     "Conferences and Events/Untitled.base",
     "People/Alexei A. Efros (Alyosha).md",
     "People/Rémi Lam (Remi).md",
@@ -280,7 +259,6 @@
     "Notes/Diffusion MOC.md",
     "Notes/North Atlantic Oscillation (NAO).md",
     "Notes/Spread skill ratio.md",
-    "Notes/CRPS.md",
     "Conferences and Events/ARCHES summary of conferences may 2025.md",
     "Notes/Spread-skill.md",
     "Notes/Untitled.base",
@@ -289,14 +267,11 @@
     "Notes/Diffusion - learns conditional expectation.md",
     "Notes/Diffusion - score based classifier guidance (conditional score based modeling).md",
     "Notes/Diffusion - score based probability evaluation.md",
-    "Notes/score function.md",
-    "Talks/Analysis of diffusion and dimension reduction.md",
     "Notes/Attachments/Tutorial on Diffusion Models for Imaging and Vision.pdf",
     "Notes/Pasted image 20250624122815.png",
     "Notes/Attachments/1_Xqna2KYL9cIprJ1TxXR36g.webp",
     "Notes/Pasted image 20250707164312.png",
     "People",
-    "Conferences and Events",
     "Notes/Attachments/e57676b4-4a28-4627-96f0-bdb3928b7ccf_2360x622.webp",
     "Notes/Attachments/crps.webp",
     "Notes/Attachments/cdf.png",

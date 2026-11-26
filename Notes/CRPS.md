@@ -22,6 +22,11 @@ PDF vs. CDF
 - reduces to MAE if point prediction
 
 
+# expectation
+
+Proper scoring rules like CRPS are designed so that if you repeat this over many events, the **true conditional distribution** wins in expectation.
+
+
 Q: however, doesn't it force distribution to have unnecessarily low variance, and assumes the point-wise ground truth is the mode/mean?
 - Guillaume Couairon: no there is no such assumption, CRPS is minimal when the exact same distribution is produced
 	- there is a loss term w.r.t to the ground truth as single point but this term cannot go to 0 (and is not meant to)
@@ -30,6 +35,7 @@ Q: however, doesn't it force distribution to have unnecessarily low variance, an
 
 Q: ok also interesting because sometimes we talk about a time sequence of observations being one possible trajectory, but here, we talk about observations as if they are independently sampled?
 - yes we just average the scores along the trajectory
+
 
 # fair CRPS
 Using 1/ [2M(M − 1)] as normalisation factor for the second term yields the fair
