@@ -1,0 +1,1 @@
+Here I place all the notes I take from scientific papers. The notes are synced using a bibliography .bib file from Zotero.

@@ -1,0 +1,305 @@
+{
+  "main": {
+    "id": "ce0955bc926e0d8c",
+    "type": "split",
+    "children": [
+      {
+        "id": "f3d0ba06013a9bc6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "26274cdf621d67dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Conferences and Events/Sci Fai 2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sci Fai 2026"
+            }
+          },
+          {
+            "id": "f1ede3aca94190c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/autoregressive vs non auto.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "autoregressive vs non auto"
+            }
+          },
+          {
+            "id": "827c592c58b749b6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Autoencoder.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Autoencoder"
+            }
+          },
+          {
+            "id": "4de7566f6cf5682f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/data assimilation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "data assimilation"
+            }
+          },
+          {
+            "id": "170d366fffacb72b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Fourier transform.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Fourier transform"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cfbe45c5754f02bb",
+    "type": "split",
+    "children": [
+      {
+        "id": "52767f1a6236734b",
+        "type": "tabs",
+        "dimension": 71.99471598414794,
+        "children": [
+          {
+            "id": "aa93b98ea430133b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "24bcc81c7e636948",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "data assimilation",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9416eea1f2ea6d2a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fcf4645e24341c3a",
+        "type": "tabs",
+        "dimension": 28.005284015852048,
+        "children": [
+          {
+            "id": "efc1e099d89fd690",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 398.5
+  },
+  "right": {
+    "id": "01a8406df206e85e",
+    "type": "split",
+    "children": [
+      {
+        "id": "995056e05196557e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ee3140f80e017e53",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Notes/data assimilation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of data assimilation"
+            }
+          },
+          {
+            "id": "71709fb27171fa51",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Notes/CRPS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for CRPS"
+            }
+          },
+          {
+            "id": "3fd6b9398c4b9b8d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Notes/CRPS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from CRPS"
+            }
+          },
+          {
+            "id": "6cb13643adc77aab",
+            "type": "leaf",
+            "state": {
+              "type": "ReferenceListView",
+              "state": {},
+              "icon": "quote-glyph",
+              "title": "References"
+            }
+          },
+          {
+            "id": "6a499e0b74f74474",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "graph:Open graph view": false,
+      "switcher:Open quick switcher": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "4de7566f6cf5682f",
+  "lastOpenFiles": [
+    "Talks/Untitled.base",
+    "Notes/data assimilation.md",
+    "Talks/Inverting scientific images with score-based generative models.md",
+    "Notes/VAE.md",
+    "Notes/Autoencoder.md",
+    "Untitled 2.base",
+    "Notes/Fourier transform.md",
+    "Notes/autoregressive vs non auto.md",
+    "Untitled.base",
+    "Untitled.canvas",
+    "Untitled 1.base",
+    "Notes/eof spatial pattern.md",
+    "Notes/Untitled 1.base",
+    "Notes/Power Spectra - 2D.md",
+    "Notes/DDPM (Denoising Diffusion Probabilistic Model) (Ho et al 2020).md",
+    "People/Tom Anderson.md",
+    "Conferences and Events/Sci Fai 2026.md",
+    "Conferences and Events/Untitled.base",
+    "People/Alexei A. Efros (Alyosha).md",
+    "People/Rémi Lam (Remi).md",
+    "Talks/The well.md",
+    "Notes/Diffusion MOC.md",
+    "Notes/North Atlantic Oscillation (NAO).md",
+    "Notes/Spread skill ratio.md",
+    "Notes/CRPS.md",
+    "Conferences and Events/ARCHES summary of conferences may 2025.md",
+    "Notes/Spread-skill.md",
+    "Notes/Untitled.base",
+    "Notes/Pasted image 20251114112725.png",
+    "Notes/Pasted image 20251114112700.png",
+    "Notes/Diffusion - learns conditional expectation.md",
+    "Notes/Diffusion - score based classifier guidance (conditional score based modeling).md",
+    "Notes/Diffusion - score based probability evaluation.md",
+    "Notes/score function.md",
+    "Talks/Analysis of diffusion and dimension reduction.md",
+    "Notes/Attachments/Tutorial on Diffusion Models for Imaging and Vision.pdf",
+    "Notes/Pasted image 20250624122815.png",
+    "Notes/Attachments/1_Xqna2KYL9cIprJ1TxXR36g.webp",
+    "Notes/Pasted image 20250707164312.png",
+    "People",
+    "Conferences and Events",
+    "Notes/Attachments/e57676b4-4a28-4627-96f0-bdb3928b7ccf_2360x622.webp",
+    "Notes/Attachments/crps.webp",
+    "Notes/Attachments/cdf.png",
+    "Untitled 1.canvas"
+  ]
+}

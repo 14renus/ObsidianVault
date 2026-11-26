@@ -1,0 +1,1 @@
+Talk at GDM: [[Environmental monitoring by Loïc Landrieu (Towards Foundation Models for Earth observation)]]

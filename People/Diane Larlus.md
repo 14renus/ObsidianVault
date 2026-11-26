@@ -1,0 +1,1 @@
+Talk at [[CVPR @ Paris 2025]]: [[Teaching video models to generalize]]

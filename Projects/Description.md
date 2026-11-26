@@ -1,0 +1,1 @@
+Contains one note for each side-project of my PhD where I log my progress and ideas. These are also linked to notes.
