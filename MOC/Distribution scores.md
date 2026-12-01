@@ -14,3 +14,5 @@
 [[Optimal Transport]]
 
 [[Maximum Mean Discrepancy (MMD)]]
+
+[[Reward Moment Matching Distillation]]
