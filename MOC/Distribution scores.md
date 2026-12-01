@@ -8,7 +8,8 @@
 
 [[CRPS]]
 
-[[Fréchet inception distance (FID)]]
+[[Wassertein Distance]]
+- [[Fréchet inception distance (FID)]]
 
 [[Optimal Transport]]
 

@@ -9,3 +9,5 @@ not used in loss or weather because:
 
 
 
+"Quantization in Wasserstein distance suffers from the curse of dimensionality, as discussed in
+Bolley et al. (Quantitative concentration inequalities for empirical measures on non-compact spaces)
