@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "9d5ee8575b133677",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/Inception score (IS).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Inception score (IS)"
-            }
-          },
-          {
             "id": "ec5b46e5a30087a0",
             "type": "leaf",
             "state": {
@@ -33,6 +19,34 @@
               },
               "icon": "lucide-file",
               "title": "Distribution scores"
+            }
+          },
+          {
+            "id": "146f3c1ba7a24da2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Maximum Mean Discrepancy (MMD).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Maximum Mean Discrepancy (MMD)"
+            }
+          },
+          {
+            "id": "9d5ee8575b133677",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Inception score (IS).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Inception score (IS)"
             }
           },
           {
@@ -120,7 +134,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -218,7 +232,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Wassertein Distance.md",
+                "file": "Notes/Maximum Mean Discrepancy (MMD).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -299,11 +313,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "086327267b46f9ff",
+  "active": "146f3c1ba7a24da2",
   "lastOpenFiles": [
-    "Notes/Fréchet inception distance (FID).md",
-    "Notes/Wassertein Distance.md",
     "MOC/Distribution scores.md",
+    "Notes/Wassertein Distance.md",
+    "Notes/Fréchet inception distance (FID).md",
     "Notes/Inception score (IS).md",
     "Notes/Maximum Mean Discrepancy (MMD).md",
     "Notes/signal to noise ratio.md",
