@@ -134,7 +134,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -232,7 +232,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Postraining for LLMS.md",
+                "file": "Notes/Maximum Mean Discrepancy (MMD).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -313,10 +313,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "146f3c1ba7a24da2",
+  "active": "26274cdf621d67dc",
   "lastOpenFiles": [
-    "Notes/Maximum Mean Discrepancy (MMD).md",
     "Notes/Postraining for LLMS.md",
+    "Notes/Maximum Mean Discrepancy (MMD).md",
     "MOC/Distribution scores.md",
     "Notes/Wassertein Distance.md",
     "Notes/Fréchet inception distance (FID).md",

@@ -6,7 +6,7 @@ comparing their mean embeddings in a Reproducing Kernel Hilbert Space (RKHS) usi
 
 Lower is better
 
-# used for distillation
+# Used for distillation
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="100%" role="img" aria-label="Diagram showing how multiple teacher and student samples are mapped into a kernel feature space to compute the Maximum Mean Discrepancy loss">
   <defs>
@@ -59,3 +59,8 @@ Lower is better
   <text x="605" y="146" font-size="11" text-anchor="middle" fill="currentColor">Backprop to</text>
   <text x="605" y="162" font-size="11" text-anchor="middle" fill="currentColor">update Student</text>
 </svg>
+$$\text{MMD}^2(P, Q) = \underbrace{\frac{1}{N^2}\sum_{i,j} k(y_i, y_j)}_{\text{Teacher spread}} + \underbrace{\frac{1}{M^2}\sum_{i,j} k(\hat{y}_i, \hat{y}_j)}_{\text{Student spread}} - \underbrace{\frac{2}{NM}\sum_{i,j} k(y_i, \hat{y}_j)}_{\text{Teacher–Student alignment}}$$
+
+- **First two terms (internal diversity):** Penalize the student if its outputs collapse to a single repetitive answer when the teacher produces diverse valid answers.
+    
+- **Third term (cross-similarity):** Pulls the student's generated samples closer to the teacher's generated samples.
