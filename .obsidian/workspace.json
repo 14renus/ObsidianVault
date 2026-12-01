@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Maximum Mean Discrepancy (MMD).md",
+                "file": "Notes/Postraining for LLMS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Maximum Mean Discrepancy (MMD)"
+              "title": "Postraining for LLMS"
             }
           },
           {
@@ -232,7 +232,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Maximum Mean Discrepancy (MMD).md",
+                "file": "Notes/Postraining for LLMS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -315,11 +315,12 @@
   },
   "active": "146f3c1ba7a24da2",
   "lastOpenFiles": [
+    "Notes/Maximum Mean Discrepancy (MMD).md",
+    "Notes/Postraining for LLMS.md",
     "MOC/Distribution scores.md",
     "Notes/Wassertein Distance.md",
     "Notes/Fréchet inception distance (FID).md",
     "Notes/Inception score (IS).md",
-    "Notes/Maximum Mean Discrepancy (MMD).md",
     "Notes/signal to noise ratio.md",
     "Notes/CRPS.md",
     "Notes/Untitled 7.base",
@@ -348,7 +349,6 @@
     "Notes/North Atlantic Oscillation (NAO).md",
     "Notes/Spread skill ratio.md",
     "Conferences and Events/ARCHES summary of conferences may 2025.md",
-    "Notes/Spread-skill.md",
     "Notes/Untitled.base",
     "Notes/Pasted image 20251114112725.png",
     "Notes/Pasted image 20251114112700.png",
