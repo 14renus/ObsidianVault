@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MOC/Reward Moment Matching Distillation.md",
+                "file": "Notes/AI in research.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Reward Moment Matching Distillation"
+              "title": "AI in research"
             }
           },
           {
@@ -246,7 +246,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "MOC/Reward Moment Matching Distillation.md",
+                "file": "Notes/AI in research.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -330,6 +330,7 @@
   "active": "dde17c4d84cb1f82",
   "lastOpenFiles": [
     "MOC/Reward Moment Matching Distillation.md",
+    "Notes/AI in research.md",
     "MOC/Distribution scores.md",
     "Notes/Maximum Mean Discrepancy (MMD).md",
     "Notes/Postraining for LLMS.md",
@@ -362,7 +363,6 @@
     "Talks/The well.md",
     "Notes/Diffusion MOC.md",
     "Notes/North Atlantic Oscillation (NAO).md",
-    "Notes/Spread skill ratio.md",
     "Notes/Untitled.base",
     "Notes/Pasted image 20251114112725.png",
     "Notes/Pasted image 20251114112700.png",
